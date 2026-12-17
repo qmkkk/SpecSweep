@@ -2,7 +2,7 @@
 
 **SpecSweep: Exact Weighted Prefix Search for Spectral Partitioning of Large FPGA Netlists**
 
-*Tianyu He, Qixuan Yan, Yunhao Ma, Rundong Zhang, and Xizhi Sun*  
+*Tianyu He, Yunhao Ma, Qixuan Yan, and Xizhi Sun*  
 *(Submitted to IEEE Embedded Systems Letters)*
 
 SpecSweep is a single-level GPU-accelerated spectral hypergraph partitioner that decouples balance enforcement from continuous direction search via an exact batched weighted prefix sweep over deterministically ordered projections. It combines:
