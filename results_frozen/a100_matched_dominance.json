@@ -1,0 +1,149 @@
+{
+  "gpu_name": "NVIDIA A100-PCIE-40GB",
+  "seed": 42,
+  "rows": [
+    {
+      "design": "sparcT1_core",
+      "eps": 0.02,
+      "directions": 512,
+      "origin_feasible": 50,
+      "strict": 50,
+      "ties": 0,
+      "violations": 0
+    },
+    {
+      "design": "sparcT1_core",
+      "eps": 0.2,
+      "directions": 512,
+      "origin_feasible": 454,
+      "strict": 453,
+      "ties": 1,
+      "violations": 0
+    },
+    {
+      "design": "neuron",
+      "eps": 0.02,
+      "directions": 512,
+      "origin_feasible": 167,
+      "strict": 163,
+      "ties": 4,
+      "violations": 0
+    },
+    {
+      "design": "neuron",
+      "eps": 0.2,
+      "directions": 512,
+      "origin_feasible": 504,
+      "strict": 493,
+      "ties": 11,
+      "violations": 0
+    },
+    {
+      "design": "stereo_vision",
+      "eps": 0.02,
+      "directions": 512,
+      "origin_feasible": 150,
+      "strict": 147,
+      "ties": 3,
+      "violations": 0
+    },
+    {
+      "design": "stereo_vision",
+      "eps": 0.2,
+      "directions": 512,
+      "origin_feasible": 503,
+      "strict": 497,
+      "ties": 6,
+      "violations": 0
+    },
+    {
+      "design": "segmentation",
+      "eps": 0.02,
+      "directions": 512,
+      "origin_feasible": 88,
+      "strict": 88,
+      "ties": 0,
+      "violations": 0
+    },
+    {
+      "design": "segmentation",
+      "eps": 0.2,
+      "directions": 512,
+      "origin_feasible": 465,
+      "strict": 461,
+      "ties": 4,
+      "violations": 0
+    },
+    {
+      "design": "dart",
+      "eps": 0.02,
+      "directions": 512,
+      "origin_feasible": 145,
+      "strict": 145,
+      "ties": 0,
+      "violations": 0
+    },
+    {
+      "design": "dart",
+      "eps": 0.2,
+      "directions": 512,
+      "origin_feasible": 491,
+      "strict": 491,
+      "ties": 0,
+      "violations": 0
+    },
+    {
+      "design": "openCV",
+      "eps": 0.02,
+      "directions": 512,
+      "origin_feasible": 209,
+      "strict": 205,
+      "ties": 4,
+      "violations": 0
+    },
+    {
+      "design": "openCV",
+      "eps": 0.2,
+      "directions": 512,
+      "origin_feasible": 503,
+      "strict": 496,
+      "ties": 7,
+      "violations": 0
+    }
+  ],
+  "vertices": {
+    "LU230": 574372,
+    "SLAM_spheric": 113115,
+    "LU_Network": 635456,
+    "bitcoin_miner": 1089284,
+    "cholesky_bdti": 266422,
+    "cholesky_mc": 113250,
+    "dart": 202354,
+    "denoise": 275638,
+    "des90": 111221,
+    "directrf": 931275,
+    "gsm_switch": 493260,
+    "bitonic_mesh": 192064,
+    "segmentation": 138295,
+    "sparcT1_chip2": 820886,
+    "sparcT1_core": 91976,
+    "stap_qrd": 240240,
+    "sparcT2_core": 300109,
+    "stereo_vision": 94050,
+    "mes_noc": 547544,
+    "minres": 261359,
+    "neuron": 92290,
+    "openCV": 217453,
+    "Ga41As41H72.mtx": 268096,
+    "StocF-1465.mtx": 1465137,
+    "dgreen.mtx": 1200611,
+    "circuit5M.mtx": 5558326
+  },
+  "seconds": 8.322292912751436,
+  "profiles_sha256": "ae21812bab22a1970ac69455ba4f7d1e5322d52e8143c46171843552b3e3fd4b",
+  "directions": 6144,
+  "origin_feasible": 3729,
+  "strict": 3689,
+  "ties": 40,
+  "violations": 0
+}

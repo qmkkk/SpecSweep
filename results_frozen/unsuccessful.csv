@@ -1,0 +1,2 @@
+phase,design,suite,method,mode,kway,objective,eps,seed,balance_mode,irls_rounds,dims,alpha,threads,run_id,status,reason
+esl_lhg_fast,circuit5M.mtx,lhg,hyspecpro_upstream,upstream,2,cut,0.02,42,hyspec,2,36,0.08,16,circuit5M.mtx_hyspecpro_upstream_99ebba9930b4c491c5e9,ERROR,error or artifact checksum

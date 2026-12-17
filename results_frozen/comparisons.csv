@@ -1,0 +1,10 @@
+phase,suite,kway,objective,balance_mode,eps,dims,irls_rounds,alpha,threads,baseline,baseline_mode,designs,mean_objective_improvement_pct,geomean_wall_speedup,wilcoxon_two_sided_p
+esl_ablation,titan23,2,cut,hyspec,0.02,36,2,0.08,16,specsweep,affine,6,8.451648184977557,0.5610701486159142,0.03125
+esl_ablation,titan23,2,cut,hyspec,0.02,36,2,0.08,16,specsweep,affine_fm,6,0.039813669774059944,0.6460216530393819,0.84375
+esl_ablation,titan23,2,cut,hyspec,0.02,36,2,0.08,16,specsweep,affine_irls,6,-1.7677233871202678,0.890336348347572,0.21875
+esl_ablation,titan23,2,cut,hyspec,0.2,36,2,0.08,16,specsweep,affine,6,7.556714447354908,0.6264438369525499,0.0625
+esl_ablation,titan23,2,cut,hyspec,0.2,36,2,0.08,16,specsweep,affine_fm,6,4.128105468789582,0.6476058603889973,0.0625
+esl_ablation,titan23,2,cut,hyspec,0.2,36,2,0.08,16,specsweep,affine_irls,6,3.3743185754955998,0.9088066335421092,0.0625
+esl_lhg_fast,lhg,2,cut,hyspec,0.02,36,2,0.08,16,hyspecpro_upstream,upstream,3,-9.850896061118823,1.1896436801706995,0.5
+esl_titan23_main,titan23,2,cut,hyspec,0.02,36,2,0.08,16,hyspecpro_upstream,upstream,22,1.8874523428467278,2.004810563816615,0.247062245520565
+esl_titan23_main,titan23,2,cut,hyspec,0.2,36,2,0.08,16,hyspecpro_upstream,upstream,22,0.6459599027919205,2.109306247069426,0.954671023161672

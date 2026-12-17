@@ -1,0 +1,7 @@
+numpy>=1.26
+scipy>=1.14
+torch>=2.4
+numba>=0.60
+cma>=4.0
+# Optional CPU baseline:
+# mtkahypar==1.7.1
